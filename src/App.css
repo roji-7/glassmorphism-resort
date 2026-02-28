@@ -1,0 +1,64 @@
+/* App-specific styles */
+
+/* Smooth scrolling disabled for GSAP control */
+html {
+  scroll-behavior: auto;
+}
+
+/* Ensure full viewport coverage */
+html,
+body,
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(61, 143, 138, 0.3);
+  color: #0B1C3B;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid #3D8F8A;
+  outline-offset: 2px;
+}
+
+/* Link hover transitions */
+a {
+  transition: color 0.2s ease;
+}
+
+/* Image loading optimization */
+img {
+  content-visibility: auto;
+}
+
+/* Prevent text selection on decorative elements */
+.glass-panel,
+.glass-pill {
+  user-select: none;
+}
+
+/* Ensure proper stacking context */
+main {
+  position: relative;
+  z-index: 1;
+}
+
+/* Mobile optimizations */
+@media (max-width: 1024px) {
+  .section-pinned {
+    min-height: 100svh;
+    height: auto;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #0B1C3B;
+  }
+}
